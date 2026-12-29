@@ -1,0 +1,35 @@
+{
+  "food": {
+    "kibble": 0,
+    "milk": 5,
+    "roti": 8,
+    "fish": 15,
+    "chicken": 22
+  },
+  "treats": {
+    "paw": 5,
+    "bow": 5,
+    "spin": 8,
+    "roll": 8,
+    "jump": 10,
+    "dance": 12,
+    "swing": 20
+  },
+  "clothes": {
+    "collar": 30,
+    "bow": 50,
+    "scarf": 70,
+    "glasses": 100
+  },
+  "beds": {
+    "velvet": 0,
+    "heart": 50,
+    "donut": 70,
+    "basket": 90,
+    "royal": 150,
+    "sofa": 200,
+    "teepee": 120,
+    "kennel": 180,
+    "castle": 350
+  }
+}
